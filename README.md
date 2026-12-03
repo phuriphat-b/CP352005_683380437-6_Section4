@@ -1,10 +1,3 @@
-# CP352005 Computer Networks 🌐
-### Template Repository สำหรับส่งงานและรายงานผลการเรียนรู้
-
-> **คำชี้แจง:** Repository นี้เป็น **Template ตัวอย่าง** สำหรับนักศึกษารายวิชา **CP352005** ใช้เป็นแนวทางในการจัดโครงสร้างโฟลเดอร์ บันทึกประวัติการทำงาน และส่งงาน (Assignments, Labs และ Certificates) ผ่าน GitHub
-
----
-
 ## 👤 ข้อมูลนักศึกษา (Student Information)
 > *ให้นักศึกษาแก้ไขข้อมูลส่วนนี้ให้เป็นข้อมูลจริงของตนเอง*
 
@@ -56,7 +49,7 @@ CP352005_68XXXXXXX-X/
 ### 2. งานปฏิบัติการ (Laboratory)
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | 🟡 In Progress | [ดูงานในโฟลเดอร์](LABORATORY/) |
+| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/) |
 | **LAB02** | Lab 2: IP Addressing & Configuration | - | ⚪ Not Started | [ดูงานในโฟลเดอร์](LABORATORY/) |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
